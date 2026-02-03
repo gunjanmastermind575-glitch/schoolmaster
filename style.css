@@ -9,6 +9,21 @@ body {
   background: #ffffff;
 }
 /* NAVBAR */
+
+@media (max-width: 768px) {
+  .bottom-nav {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .bottom-nav.active {
+    display: flex;
+  }
+}
+
 /* HEADER */
 .header {
   position: sticky;
@@ -498,3 +513,4 @@ body {
   max-width: 900px;
   margin: auto;
 }
+

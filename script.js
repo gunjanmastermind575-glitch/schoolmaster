@@ -23,9 +23,8 @@ setInterval(() => {
   nextSlide();
 }, 4000);
 
-const menuToggle = document.getElementById("menuToggle");
-  const bottomNav = document.getElementById("bottomNav");
+function toggleMenu() {
+  const menu = document.getElementById("menu");
+  menu.classList.toggle("active");
+}
 
-  menuToggle.addEventListener("click", () => {
-    bottomNav.classList.toggle("active");
-  });
